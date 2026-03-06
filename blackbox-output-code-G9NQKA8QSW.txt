@@ -1,0 +1,25 @@
+/mens-fashion-store
+├── app
+│   ├── admin
+│   │   └── page.jsx          (Admin Dashboard)
+│   ├── cart
+│   │   └── page.jsx          (Shopping Cart)
+│   ├── checkout
+│   │   └── page.jsx          (Checkout Form)
+│   ├── product
+│   │   └── [id]
+│   │       └── page.jsx      (Product Details)
+│   ├── globals.css           (Global Styles)
+│   ├── layout.jsx            (Root Layout)
+│   └── page.jsx              (Homepage)
+├── components
+│   ├── ui/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── ProductCard.jsx
+│   │   └── Hero.jsx
+│   └── cart/
+│       └── CartContext.jsx   (State Management)
+├── lib
+│   └── data.js               (Mock Database)
+└── tailwind.config.js
